@@ -2,19 +2,18 @@
 
 This is the project I built during the UCS067 lab. It is a small REST API for managing students and the courses they are enrolled in. I started with a simple "Hello" endpoint and kept adding features experiment by experiment: CRUD operations, a MySQL database, search, pagination, a student–course relationship, validation, testing and finally basic authentication with Spring Security.
 
-This repo covers Experiments 1 to 9. Experiments 10 and 11 (deployment with Docker) were not part of what we had to submit, so they are not included here.
 
-**Name:** ____________  
-**Roll No.:** ____________  
-**Branch:** ____________
+**Name:** Anurag Chadha
+**Roll No.:** 12411098 
+**Branch:** CSE-B
 
 ---
 
 ## Tech stack
 
-- Java (JDK 17 or above)
+- Java 
 - Spring Boot (Spring Web MVC, Spring Data JPA, Validation, Security, DevTools)
-- MySQL 8
+- MySQL 
 - Maven
 - IntelliJ IDEA
 - cURL (for testing the APIs from Command Prompt)
